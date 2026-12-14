@@ -1,0 +1,8 @@
+{
+  "name": "Pizza Mania",
+  "description": "Artisanal wood-fired pizza showcase featuring scroll-driven flavor exploration, interactive cheese-pull physics, and craft storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
